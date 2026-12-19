@@ -1,0 +1,1094 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyto_Moad6001913🧬🤍 | Genetics &amp; Cytogenetics Exam</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo (Arabic) & Inter (English) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        arabic: ['Cairo', 'sans-serif'],
+                        english: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        ocean: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            200: '#bae6fd',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                        },
+                        teal: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            500: '#14b8a6',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Cairo', 'Inter', sans-serif;
+            transition: background-color 0.25s ease, color 0.25s ease;
+        }
+        .ltr-card {
+            direction: ltr;
+            text-align: left;
+            font-family: 'Inter', 'Cairo', sans-serif;
+        }
+        .fade-in {
+            animation: fadeIn 0.25s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; height: 6px; }
+        ::-webkit-scrollbar-track { background: transparent; }
+        ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.5); border-radius: 9999px; }
+        ::-webkit-scrollbar-thumb:hover { background: rgba(100, 116, 139, 0.7); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-900 dark:text-slate-100 min-h-screen flex flex-col">
+
+    <!-- ================= STICKY HEADER ================= -->
+    <header class="sticky top-0 z-40 backdrop-blur-md bg-white/85 dark:bg-slate-900/85 border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-5xl mx-auto px-4 py-3 flex items-center justify-between gap-3">
+            <button onclick="goHome()" class="flex items-center gap-2.5 text-right group">
+                <div class="w-10 h-10 rounded-2xl bg-gradient-to-br from-teal-500 to-ocean-600 text-white flex items-center justify-center shadow-md group-hover:scale-105 transition shrink-0">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.75 3.104v5.714a2.25 2.25 0 01-.659 1.591L5 14.5M9.75 3.104c-.251.023-.501.05-.75.082m.75-.082a24.301 24.301 0 014.5 0m0 0v5.714c0 .597.237 1.17.659 1.591L19.8 15.3M14.25 3.104c.251.023.501.05.75.082M19.8 15.3l-1.57.393A9.065 9.065 0 0112 15a9.065 9.065 0 00-6.23-.693L5 14.5m14.8.8l1.402 1.402c1.232 1.232.65 3.318-1.067 3.611A48.309 48.309 0 0112 21c-2.773 0-5.491-.235-8.135-.687-1.718-.293-2.3-2.379-1.067-3.61L5 14.5"></path>
+                    </svg>
+                </div>
+                <div>
+                    <h1 class="font-bold text-sm sm:text-base leading-tight text-slate-900 dark:text-white font-english">Cyto_Moad6001913🧬🤍</h1>
+                    <p class="text-[11px] text-teal-600 dark:text-teal-400 font-semibold">تصميم وإعداد: Cyto_Moad6001913🧬🤍 • 113 سؤالاً</p>
+                </div>
+            </button>
+
+            <div class="flex items-center gap-2">
+                <button id="theme-toggle" onclick="toggleTheme()" aria-label="تبديل الوضع الليلي"
+                    class="p-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-amber-300 transition">
+                    <svg id="icon-moon" class="w-5 h-5 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"></path>
+                    </svg>
+                    <svg id="icon-sun" class="w-5 h-5 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+        <!-- ========== 1. HOME DASHBOARD ========== -->
+        <section id="home-screen" class="space-y-6 fade-in">
+            <!-- Hero Banner -->
+            <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-teal-600 via-teal-700 to-ocean-700 text-white p-6 sm:p-9 shadow-xl">
+                <div class="relative z-10 max-w-2xl">
+                    <span class="inline-block px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold mb-3 border border-white/20">
+                        تصميم وإعداد: Cyto_Moad6001913🧬🤍
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-extrabold mb-3 leading-tight font-english">
+                        Cyto_Moad6001913🧬🤍
+                    </h2>
+                    <p class="text-teal-50/90 text-sm sm:text-base leading-relaxed mb-5">
+                        الاختبار الشامل الموحد بعد إزالة أسئلة <strong>Cell Cycle / Mitosis / Meiosis</strong>، مقسّم بوضوح إلى قسمين: <strong>أسئلة صح أم خطأ (50 T/F)</strong> و <strong>أسئلة اختيار من متعدد (63 MCQ)</strong>.
+                    </p>
+                    <div class="flex flex-wrap items-center gap-2 mb-6">
+                        <span class="px-3 py-1.5 rounded-xl bg-white/20 text-xs font-bold">113 سؤال إجمالي</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-white/20 text-xs font-bold">50 T/F (صح أم خطأ)</span>
+                        <span class="px-3 py-1.5 rounded-xl bg-white/20 text-xs font-bold">63 MCQ (اختيار من متعدد)</span>
+                    </div>
+                    <button onclick="startExam('all')"
+                        class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-2xl bg-white text-teal-700 hover:bg-teal-50 font-extrabold text-sm sm:text-base shadow-lg transition hover:scale-[1.02] active:scale-[0.99]">
+                        <span>ابدأ الاختبار الشامل الموحد (113 سؤال)</span>
+                        <svg class="w-5 h-5 rotate-180" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"></path>
+                        </svg>
+                    </button>
+                </div>
+                <div class="absolute -left-16 -bottom-16 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+                <div class="absolute left-12 top-6 w-28 h-28 rounded-full bg-ocean-400/25 blur-xl pointer-events-none"></div>
+            </div>
+
+            <!-- Settings Toggles -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 sm:p-5 border border-slate-200 dark:border-slate-700 shadow-sm grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <label class="flex items-center justify-between gap-3 cursor-pointer p-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/40 transition">
+                    <div>
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">التصحيح الفوري</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400">عرض الإجابة والشرح مباشرة</div>
+                    </div>
+                    <input id="toggle-instant" type="checkbox" checked class="w-5 h-5 accent-teal-600 rounded cursor-pointer">
+                </label>
+
+                <label class="flex items-center justify-between gap-3 cursor-pointer p-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/40 transition">
+                    <div>
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">خلط الأسئلة (Shuffle)</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400">تبديل أماكن الأسئلة داخل كل قسم</div>
+                    </div>
+                    <input id="toggle-shuffle" type="checkbox" class="w-5 h-5 accent-teal-600 rounded cursor-pointer">
+                </label>
+
+                <label class="flex items-center justify-between gap-3 cursor-pointer p-2 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-700/40 transition">
+                    <div>
+                        <div class="font-bold text-sm text-slate-900 dark:text-white">المؤقت (Timer)</div>
+                        <div class="text-xs text-slate-500 dark:text-slate-400">حساب الوقت المستغرق</div>
+                    </div>
+                    <input id="toggle-timer" type="checkbox" checked class="w-5 h-5 accent-teal-600 rounded cursor-pointer">
+                </label>
+            </div>
+
+            <!-- 3 Unified Launch Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <!-- Card 1: Combined Unified Exam -->
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border-2 border-teal-500/40 dark:border-teal-400/40 shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-teal-500 to-ocean-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 12h16.5m-16.5 3.75h16.5M3.75 19.5h16.5M5.625 4.5h12.75a1.875 1.875 0 010 3.75H5.625a1.875 1.875 0 010-3.75z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-extrabold text-lg text-slate-900 dark:text-white">الاختبار الشامل الموحد</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            اختبار واحد متواصل يبدأ بأسئلة <strong>T/F (50)</strong> متبوعة بأسئلة <strong>MCQ (63)</strong>.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300">113 سؤال</span>
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300">Genetics + Aberrations</span>
+                        </div>
+                    </div>
+                    <button onclick="startExam('all')" class="w-full py-3 rounded-2xl bg-gradient-to-l from-teal-600 to-ocean-600 hover:from-teal-700 hover:to-ocean-700 text-white font-bold text-sm shadow-sm transition">
+                        ابدأ الكل (113 سؤال)
+                    </button>
+                </div>
+
+                <!-- Card 2: True / False Only -->
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-indigo-500 to-blue-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-extrabold text-lg text-slate-900 dark:text-white">قسم صح أم خطأ (T/F)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            يضم <strong>35</strong> سؤال Genetics + <strong>15</strong> سؤال Chromosomal Aberrations مع تصحيح العبارات الخاطئة.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300">50 سؤال T/F</span>
+                        </div>
+                    </div>
+                    <button onclick="startExam('tf')" class="w-full py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-sm shadow-sm transition">
+                        ابدأ قسم T/F (50 سؤال)
+                    </button>
+                </div>
+
+                <!-- Card 3: MCQ Only -->
+                <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 border border-slate-200 dark:border-slate-700 shadow-sm flex flex-col justify-between space-y-5">
+                    <div class="space-y-2.5">
+                        <div class="w-12 h-12 rounded-2xl bg-gradient-to-br from-ocean-500 to-cyan-600 text-white flex items-center justify-center shadow-md">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 6.75h12M8.25 12h12m-12 5.25h12M3.75 6.75h.007v.008H3.75V6.75zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zM3.75 12h.007v.008H3.75V12zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm-.375 5.25h.007v.008H3.75v-.008zm.375 0a.375.375 0 11-.75 0 .375.375 0 01.75 0z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="font-extrabold text-lg text-slate-900 dark:text-white">قسم اختيار من متعدد (MCQ)</h3>
+                        <p class="text-xs sm:text-sm text-slate-500 dark:text-slate-400 leading-relaxed">
+                            يضم <strong>33</strong> سؤال Genetics + <strong>30</strong> سؤال Chromosomal Aberrations متدرجة الصعوبة.
+                        </p>
+                        <div class="flex flex-wrap gap-1.5 pt-1">
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-ocean-100 dark:bg-ocean-900/50 text-ocean-700 dark:text-ocean-300">63 سؤال MCQ</span>
+                        </div>
+                    </div>
+                    <button onclick="startExam('mcq')" class="w-full py-3 rounded-2xl bg-ocean-600 hover:bg-ocean-700 text-white font-bold text-sm shadow-sm transition">
+                        ابدأ قسم MCQ (63 سؤال)
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== 2. EXAM SCREEN ========== -->
+        <section id="exam-screen" class="hidden space-y-5 fade-in">
+            <!-- Top Exam Toolbar -->
+            <div class="bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <div class="flex items-center gap-2.5 flex-wrap">
+                        <span id="exam-mode-label" class="text-xs sm:text-sm font-bold text-teal-700 dark:text-teal-300 bg-teal-50 dark:bg-teal-900/40 px-3 py-1 rounded-full border border-teal-200 dark:border-teal-800">
+                            الاختبار الشامل
+                        </span>
+                        <span id="timer-badge" class="text-xs font-bold text-slate-600 dark:text-slate-300 bg-slate-100 dark:bg-slate-700 px-3 py-1 rounded-full font-english">
+                            00:00
+                        </span>
+                        <span id="live-score-container" class="hidden text-xs font-bold text-emerald-700 dark:text-emerald-300 bg-emerald-50 dark:bg-emerald-900/40 px-3 py-1 rounded-full border border-emerald-200 dark:border-emerald-800">
+                            النتيجة: <span id="live-score" class="font-english">0</span> / <span id="live-answered" class="font-english">0</span>
+                        </span>
+                    </div>
+
+                    <div class="flex items-center gap-2">
+                        <button onclick="toggleNavigator()"
+                            class="px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-700 dark:text-slate-200 transition flex items-center gap-1.5">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6A2.25 2.25 0 016 3.75h2.25A2.25 2.25 0 0110.5 6v2.25a2.25 2.25 0 01-2.25 2.25H6a2.25 2.25 0 01-2.25-2.25V6zM3.75 15.75A2.25 2.25 0 016 13.5h2.25a2.25 2.25 0 012.25 2.25V18a2.25 2.25 0 01-2.25 2.25H6A2.25 2.25 0 013.75 18v-2.25zM13.5 6a2.25 2.25 0 012.25-2.25H18A2.25 2.25 0 0120.25 6v2.25A2.25 2.25 0 0118 10.5h-2.25a2.25 2.25 0 01-2.25-2.25V6zM13.5 15.75a2.25 2.25 0 012.25-2.25H18a2.25 2.25 0 012.25 2.25V18A2.25 2.25 0 0118 20.25h-2.25A2.25 2.25 0 0113.5 18v-2.25z"></path>
+                            </svg>
+                            خريطة الأسئلة
+                        </button>
+                        <button onclick="finishExam()"
+                            class="px-3.5 py-1.5 rounded-xl text-xs font-bold bg-rose-600 hover:bg-rose-700 text-white transition shadow-sm">
+                            إنهاء وعرض النتيجة
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Progress Bar -->
+                <div class="space-y-1">
+                    <div class="flex justify-between text-xs font-semibold text-slate-500 dark:text-slate-400">
+                        <span id="progress-label">سؤال 1 من 113</span>
+                        <span id="answered-label">تمت الإجابة: 0</span>
+                    </div>
+                    <div class="w-full h-2.5 bg-slate-100 dark:bg-slate-700 rounded-full overflow-hidden">
+                        <div id="progress-bar" class="h-full bg-gradient-to-l from-teal-500 to-ocean-500 transition-all duration-300 rounded-full" style="width: 1%"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Question Navigation Map (Collapsible, Grouped by T/F & MCQ) -->
+            <div id="question-navigator" class="hidden bg-white dark:bg-slate-800 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 shadow-sm space-y-3">
+                <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-slate-500 dark:text-slate-400">
+                    <span class="font-bold text-slate-800 dark:text-slate-100">خريطة التنقل السريع بين الأسئلة</span>
+                    <div class="flex items-center gap-3">
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-teal-600 inline-block"></span> الحالي</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span> صحيح</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span> خاطئ</span>
+                        <span class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-ocean-500 inline-block"></span> مجاب</span>
+                    </div>
+                </div>
+                <div id="nav-grid" class="space-y-3 max-h-64 overflow-y-auto p-1"></div>
+            </div>
+
+            <!-- Question Card (LTR for English content) -->
+            <div class="ltr-card bg-white dark:bg-slate-800 rounded-3xl p-5 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-md">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-5">
+                    <div class="flex items-center gap-2 flex-wrap">
+                        <span id="q-source-badge" class="text-xs font-bold px-3 py-1 rounded-full bg-ocean-100 dark:bg-ocean-900/50 text-ocean-700 dark:text-ocean-300">
+                            Genetics Exam • Q1 T/F
+                        </span>
+                        <span id="q-type-badge" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200">
+                            MCQ
+                        </span>
+                        <span id="q-difficulty-badge" class="hidden text-xs font-bold px-2.5 py-1 rounded-full"></span>
+                    </div>
+                    <span id="q-number-badge" class="text-xs font-bold text-slate-500 dark:text-slate-400">
+                        #1
+                    </span>
+                </div>
+
+                <h3 id="q-text" class="text-base sm:text-xl font-bold text-slate-900 dark:text-white leading-relaxed mb-6">
+                    Loading question...
+                </h3>
+
+                <div id="options-container" class="space-y-3"></div>
+
+                <!-- Instant Feedback Box -->
+                <div id="feedback-box" class="hidden mt-6 p-4 rounded-2xl border transition-all">
+                    <div id="feedback-title" class="font-bold text-sm sm:text-base mb-1"></div>
+                    <div id="feedback-explanation" class="text-xs sm:text-sm leading-relaxed opacity-95"></div>
+                </div>
+            </div>
+
+            <!-- Bottom Navigation Controls -->
+            <div class="flex items-center justify-between gap-3">
+                <button id="btn-prev" onclick="prevQuestion()"
+                    class="px-5 py-3 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 hover:bg-slate-50 dark:hover:bg-slate-700 font-bold text-sm text-slate-700 dark:text-slate-200 transition disabled:opacity-40 disabled:cursor-not-allowed flex items-center gap-2">
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"></path>
+                    </svg>
+                    السابق
+                </button>
+
+                <button id="btn-next" onclick="nextQuestion()"
+                    class="px-6 py-3 rounded-2xl bg-gradient-to-l from-teal-600 to-ocean-600 hover:from-teal-700 hover:to-ocean-700 text-white font-bold text-sm shadow-md transition flex items-center gap-2">
+                    <span id="btn-next-label">التالي</span>
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5"></path>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========== 3. RESULTS SCREEN ========== -->
+        <section id="results-screen" class="hidden space-y-6 fade-in">
+            <div class="bg-white dark:bg-slate-800 rounded-3xl p-6 sm:p-8 border border-slate-200 dark:border-slate-700 shadow-md text-center space-y-6">
+                <div>
+                    <span class="inline-block px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300 text-xs font-bold mb-2">
+                        انتهى الاختبار
+                    </span>
+                    <h2 id="result-title" class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+                        النتيجة النهائية
+                    </h2>
+                    <p id="result-message" class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-1"></p>
+                </div>
+
+                <!-- Summary Stats -->
+                <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 max-w-2xl mx-auto">
+                    <div class="p-4 rounded-2xl bg-ocean-50 dark:bg-ocean-900/30 border border-ocean-200 dark:border-ocean-800">
+                        <div class="text-xs text-ocean-700 dark:text-ocean-300 font-semibold mb-1">النسبة المئوية</div>
+                        <div id="res-percent" class="text-2xl font-extrabold text-ocean-700 dark:text-ocean-300 font-english">0%</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800">
+                        <div class="text-xs text-emerald-700 dark:text-emerald-300 font-semibold mb-1">إجابات صحيحة</div>
+                        <div id="res-correct" class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 font-english">0</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-rose-50 dark:bg-rose-900/30 border border-rose-200 dark:border-rose-800">
+                        <div class="text-xs text-rose-700 dark:text-rose-300 font-semibold mb-1">إجابات خاطئة</div>
+                        <div id="res-wrong" class="text-2xl font-extrabold text-rose-600 dark:text-rose-400 font-english">0</div>
+                    </div>
+                    <div class="p-4 rounded-2xl bg-slate-100 dark:bg-slate-700/50 border border-slate-200 dark:border-slate-600">
+                        <div class="text-xs text-slate-600 dark:text-slate-300 font-semibold mb-1">الوقت المستغرق</div>
+                        <div id="res-time" class="text-2xl font-extrabold text-slate-800 dark:text-slate-100 font-english">00:00</div>
+                    </div>
+                </div>
+
+                <!-- Breakdown by Section (T/F vs MCQ) -->
+                <div id="section-breakdown" class="hidden text-right bg-slate-50 dark:bg-slate-700/35 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 max-w-2xl mx-auto">
+                    <h4 class="font-bold text-sm text-slate-800 dark:text-slate-100 mb-3 text-center">تفصيل النتيجة حسب القسم</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div id="bd-tf-card" class="p-3 rounded-xl bg-white dark:bg-slate-800 border border-indigo-200 dark:border-indigo-800 flex items-center justify-between">
+                            <span class="text-xs font-bold text-indigo-700 dark:text-indigo-300">صح أم خطأ (T/F)</span>
+                            <span id="bd-tf-score" class="text-sm font-extrabold text-slate-800 dark:text-white font-english">0 / 0</span>
+                        </div>
+                        <div id="bd-mcq-card" class="p-3 rounded-xl bg-white dark:bg-slate-800 border border-ocean-200 dark:border-ocean-800 flex items-center justify-between">
+                            <span class="text-xs font-bold text-ocean-700 dark:text-ocean-300">اختيار من متعدد (MCQ)</span>
+                            <span id="bd-mcq-score" class="text-sm font-extrabold text-slate-800 dark:text-white font-english">0 / 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Breakdown by Difficulty -->
+                <div id="difficulty-breakdown" class="hidden text-right bg-slate-50 dark:bg-slate-700/35 rounded-2xl p-4 border border-slate-200 dark:border-slate-700 max-w-2xl mx-auto">
+                    <h4 class="font-bold text-sm text-slate-800 dark:text-slate-100 mb-3 text-center">تفصيل النتيجة حسب مستوى الصعوبة</h4>
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                        <div id="bd-easy-card" class="p-3 rounded-xl bg-emerald-50 dark:bg-emerald-900/30 border border-emerald-200 dark:border-emerald-800 flex items-center justify-between">
+                            <span class="text-xs font-bold text-emerald-700 dark:text-emerald-300">سهل (Easy)</span>
+                            <span id="bd-easy-score" class="text-sm font-extrabold text-emerald-700 dark:text-emerald-300 font-english">0 / 0</span>
+                        </div>
+                        <div id="bd-medium-card" class="p-3 rounded-xl bg-amber-50 dark:bg-amber-900/30 border border-amber-200 dark:border-amber-800 flex items-center justify-between">
+                            <span class="text-xs font-bold text-amber-700 dark:text-amber-300">متوسط (Medium)</span>
+                            <span id="bd-medium-score" class="text-sm font-extrabold text-amber-700 dark:text-amber-300 font-english">0 / 0</span>
+                        </div>
+                        <div id="bd-hard-card" class="p-3 rounded-xl bg-rose-50 dark:bg-rose-900/30 border border-rose-200 dark:border-rose-800 flex items-center justify-between">
+                            <span class="text-xs font-bold text-rose-700 dark:text-rose-300">صعب (Hard)</span>
+                            <span id="bd-hard-score" class="text-sm font-extrabold text-rose-700 dark:text-rose-300 font-english">0 / 0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Result Action Buttons -->
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <button onclick="restartCurrentMode()" class="px-5 py-3 rounded-2xl bg-gradient-to-l from-teal-600 to-ocean-600 hover:from-teal-700 hover:to-ocean-700 text-white font-bold text-sm shadow-md transition">
+                        إعادة نفس الاختبار
+                    </button>
+                    <button onclick="goHome()" class="px-5 py-3 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-700 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-100 font-bold text-sm transition">
+                        العودة للرئيسية
+                    </button>
+                </div>
+            </div>
+
+            <!-- Review Section -->
+            <div class="space-y-4">
+                <div class="flex flex-wrap items-center justify-between gap-3">
+                    <h3 class="font-extrabold text-lg text-slate-900 dark:text-white">مراجعة الإجابات</h3>
+                    <div class="flex items-center gap-2 bg-white dark:bg-slate-800 p-1 rounded-2xl border border-slate-200 dark:border-slate-700">
+                        <button id="filter-all" onclick="setReviewFilter('all')" class="px-4 py-1.5 rounded-xl text-xs font-bold bg-teal-600 text-white transition">
+                            الكل
+                        </button>
+                        <button id="filter-wrong" onclick="setReviewFilter('wrong')" class="px-4 py-1.5 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition">
+                            مراجعة الأخطاء فقط
+                        </button>
+                    </div>
+                </div>
+
+                <div id="review-list" class="space-y-3"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="py-5 text-center text-xs text-slate-500 dark:text-slate-400 border-t border-slate-200/70 dark:border-slate-800 font-semibold">
+        تم التصميم والإعداد بواسطة: <span class="text-teal-600 dark:text-teal-400 font-extrabold font-english">Cyto_Moad6001913🧬🤍</span> &nbsp;|&nbsp; 113 Questions (50 T/F • 63 MCQ)
+    </footer>
+
+    <!-- ================= JAVASCRIPT ================= -->
+    <script>
+        // ================= QUESTION BANK 1: GENETICS EXAM (Q1: 42 T/F) =================
+        const Q1_DATA = [
+            { id: 1, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Genetics is the science dealing only with the structure of genetic material.", answer: "F", correction: "It deals with heredity, variation, and the structure and function of genetic material." },
+            { id: 2, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Molecular genetics studying structure, composition of chromosomes as well as, diagnosis of chromosomal abnormalities associated with diseases.", answer: "F", correction: "This is the definition of Cytogenetics." },
+            { id: 3, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Heterochromatin is a less condensed gene rich region of chromosome that stain lighter.", answer: "F", correction: "That is Euchromatin. Heterochromatin is highly condensed, gene-poor, and stains darker." },
+            { id: 4, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Genes are the structural unit of DNA.", answer: "F", correction: "Nucleotides are the structural unit of DNA; genes are the functional unit." },
+            { id: 5, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The backbone of the DNA strands is formed of nucleotides linked together by hydrogen bonds.", answer: "F", correction: "Linked together by phosphodiester bonds (hydrogen bonds link complementary bases)." },
+            { id: 6, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "DNA is a double stranded molecule in which the two strands are complementary and parallel to each other.", answer: "F", correction: "Complementary and antiparallel to each other." },
+            { id: 7, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Oligogenic characters are qualitative characters which display continuous variation.", answer: "F", correction: "Oligogenic characters display discontinuous variation (polygenic characters display continuous variation)." },
+            { id: 8, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Genetic engineering - It deals with the manipulation of genetic material to produce new traits of better benefits.", answer: "T", correction: "" },
+            { id: 9, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Genomics is a study of a complete set of genetic information of an organism.", answer: "T", correction: "" },
+            { id: 10, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The genome includes both genes and non-coding DNA.", answer: "T", correction: "" },
+            { id: 11, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "If genes are located on the same chromosome they are called linked genes.", answer: "T", correction: "" },
+            { id: 12, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The farther apart the two genes were, the more likely they were to be separated by crossing-over during meiosis.", answer: "T", correction: "" },
+            { id: 13, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The rate of Crossing-over decrease as distances between genes increase.", answer: "F", correction: "The rate of crossing-over increases as distances between genes increase." },
+            { id: 14, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The rate of Crossing-over between genes is used to construct genetic maps, including maps of the human genome.", answer: "T", correction: "" },
+            { id: 15, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Meiosis takes place in all somatic cells while mitosis is restricted only to the gamates (sex cells).", answer: "F", correction: "Mitosis takes place in somatic cells; meiosis takes place in sex cells (gametogenesis)." },
+            { id: 16, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Each mitotic division gives four genetically different gamates.", answer: "F", correction: "Mitosis gives two genetically identical daughter cells; meiosis gives four different gametes." },
+            { id: 17, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "There are four stages in mitosis; Inter-phase, Metaphase, Anaphase and Telophase.", answer: "F", correction: "The four stages are Prophase, Metaphase, Anaphase, and Telophase." },
+            { id: 18, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "During Meiosis gamete (sex) cells undergo a \"double division\", maintaining the chromosomal count of 46 chromosome.", answer: "F", correction: "Reducing the chromosomal count in half to 23 chromosomes (haploid)." },
+            { id: 19, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "During Meiosis Males produce 4 viable sperms and Females produce 4 viable eggs \"mature ova\".", answer: "F", correction: "Females produce 1 viable egg (mature ovum) and 3 polar bodies." },
+            { id: 20, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Meiosis I referred to as an equational division because the ploidy is reduced from diploid to haploid.", answer: "F", correction: "Meiosis I is a reductional division (Meiosis II is equational)." },
+            { id: 21, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Meiosis I segregates sister chromatids while Meiosis II segregates homologous chromosomes.", answer: "F", correction: "Meiosis I segregates homologous chromosomes; Meiosis II segregates sister chromatids." },
+            { id: 22, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Crossing-over multiplies the already huge number of different gamete types produced by independent assortment.", answer: "T", correction: "" },
+            { id: 23, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Discovery of bacterial transformation by Griffith's experiments showed that protein is the transforming principle.", answer: "F", correction: "Showed that DNA (not protein) is the transforming principle." },
+            { id: 24, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Hershey and Chase Experiment used radioactive phosphorous molecules to distinguish the viral protein coat and radioactive sulfur to label the genetic material (DNA).", answer: "F", correction: "Radioactive sulfur (35S) labeled protein; radioactive phosphorus (32P) labeled DNA." },
+            { id: 25, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Antiparallelism in a DNA molecule arises from the orientation of the nitrogenous bases.", answer: "F", correction: "It arises from the orientation of the sugar-phosphate backbone (5'→3' vs. 3'→5')." },
+            { id: 26, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "RNA polymerase is the major replication enzyme can only add bases to an existing nucleic acid strand (primer).", answer: "F", correction: "DNA polymerase is the major replication enzyme that requires a primer." },
+            { id: 27, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Human chromosome replicates simultaneously at hundreds of points, called replication fork.", answer: "F", correction: "Called origins of replication." },
+            { id: 28, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "PCR uses DNA polymerase to rapidly replicate a specific DNA sequence in a tube.", answer: "T", correction: "" },
+            { id: 29, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "PCR amplifies a specific nucleic acid sequence (target sequence).", answer: "T", correction: "" },
+            { id: 30, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The number of amplified pieces of DNA equals 2^n, where n is the number of DNA molecules.", answer: "F", correction: "Equals 2^n, where n is the number of cycles." },
+            { id: 31, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The relationship between nucleic acids and proteins as a directional flow of information called the \"central dogma\".", answer: "T", correction: "" },
+            { id: 32, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The mRNA sequence is complementary to the DNA coding strand and is the same sequence as the DNA template strand.", answer: "F", correction: "mRNA is complementary to the template strand and same as the coding strand (U replaces T)." },
+            { id: 33, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "mRNA carries the information that specifies a particular protein.", answer: "T", correction: "" },
+            { id: 34, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Each three mRNA bases in a row form a genetic code word called anticodon that specifies a certain amino acid.", answer: "F", correction: "Called a codon (anticodon is on tRNA)." },
+            { id: 35, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Codon on t-RNA is complementary to specific anticodon on mRNA.", answer: "F", correction: "Anticodon on tRNA is complementary to a specific codon on mRNA." },
+            { id: 36, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "RNA polymerase adds the RNA nucleotides moving along the DNA strand in a 5' to 3' direction, synthesizing the RNA molecule in a 3' to 5' direction.", answer: "F", correction: "Moves along the template strand in the 3' to 5' direction, synthesizing RNA in the 5' to 3' direction." },
+            { id: 37, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The coding strand of the DNA is complementary to that of the mRNA.", answer: "F", correction: "The template strand is complementary to mRNA." },
+            { id: 38, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Because mRNA is short-lived, a cell must constantly transcribe certain genes to maintain supplies of essential proteins.", answer: "T", correction: "" },
+            { id: 39, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "The first mRNA codon is \"start codon\" which always specifies an amino acid phenylalanine.", answer: "F", correction: "Always specifies methionine (AUG)." },
+            { id: 40, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Because there are four different bases in RNA there are 62 possible codons in the genetic code.", answer: "F", correction: "There are 64 possible codons (4³ = 64)." },
+            { id: 41, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Each amino acid is specified by one codone.", answer: "F", correction: "Most amino acids are specified by more than one codon (degenerate code)." },
+            { id: 42, source: 'Genetics Exam', section: 'Q1 • T/F', type: 'tf', question: "Translation Elongation halts when the A site of the ribosome has stop codon.", answer: "T", correction: "" }
+        ];
+
+        // ================= QUESTION BANK 2: GENETICS EXAM (Q2: 42 MCQ) =================
+        const Q2_DATA = [
+            { id: 1, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The genetic information in a cell includes its chromosomes and plasmids (in bacterial cells) is called:", options: { a: "Homologous chromosomes", b: "Nucleotides", c: "Genome", d: "Genes" }, answer: "c" },
+            { id: 2, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "...is a segment of DNA that code for functional products it's the functional unit of DNA while ...is a single copy of a gene that may be of paternal or maternal copy on homologous chromosomes:", options: { a: "Gene / chromosome", b: "Chromosome / Allele", c: "Gene / Genome", d: "Gene / Allele" }, answer: "d" },
+            { id: 3, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "...is the genetic material as long as the cell in resting stage while ...is the organized genetic material that can be seen only when the cell prepare for division either by mitosis or meiosis:", options: { a: "Gene / chromosome", b: "Chromosome / Allele", c: "Chromatin / Chromosome", d: "Chromosome / Chromatin" }, answer: "c" },
+            { id: 4, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Pair of chromosomes (maternal and paternal) that are similar in shape and size and carry genes controlling the same inherited traits:", options: { a: "Sex chromosomes", b: "Homologous chromosomes", c: "Autosomal chromosomes", d: "All of the above" }, answer: "b" },
+            { id: 5, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The structure unit of DNA is called:", options: { a: "Alleles", b: "Nucleotides", c: "Chromosomes", d: "Genes" }, answer: "b" },
+            { id: 6, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Nucleotide molecules composed of:", options: { a: "Pentose sugar", b: "Nitrogen bases", c: "Phosphoric acid", d: "All of the above" }, answer: "d" },
+            { id: 7, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The following nucleotides are found in the DNA except:", options: { a: "Adenine", b: "Guanine", c: "Uracil", d: "Cytosine" }, answer: "c" },
+            { id: 8, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "In DNA adenine is always bound to thymine by double hydrogen bonds but guanine is bound to cytosine by triple hydrogen bonds:", options: { a: "Complementary base pairs", b: "Purines", c: "Pyrimidines", d: "None of the above" }, answer: "a" },
+            { id: 9, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "DNA nucleotide sequences that code for proteins (coding sequence):", options: { a: "Exons", b: "Introns", c: "Primers", d: "Promoters" }, answer: "a" },
+            { id: 10, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "DNA nucleotide sequences that do not code for proteins; removed from RNA before it leaves the nucleus (non coding sequence):", options: { a: "Exons", b: "Introns", c: "Primers", d: "Promoters" }, answer: "b" },
+            { id: 11, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Is the basic repeating subunit of chromatin packaging inside the cell's nucleus that repeatedly fold on themselves to tighten and condense the DNA:", options: { a: "Chromosome", b: "Spliceosome", c: "Nucleosome", d: "Cytosome" }, answer: "c" },
+            { id: 12, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Refers to the number and appearance of chromosomes in the nucleus, it's the rearrangement of chromosomes depending on size shape and staining pattern:", options: { a: "Genotype", b: "Phenotype", c: "Genetic structure", d: "Karyotype" }, answer: "d" },
+            { id: 13, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The science deals with combined study of cytology and genetics. That means study of chromosome:", options: { a: "Cytogenetics", b: "Molecular Genetics", c: "Mendelian Genetics", d: "Quantitative Genetics" }, answer: "a" },
+            { id: 14, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The science deals with frequencies of genes and genotypes in a population:", options: { a: "Medical Genetics", b: "Population Genetics", c: "Mendelian Genetics", d: "Quantitative Genetics" }, answer: "b" },
+            { id: 15, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "A sequence of changes, which involves period of growth, replication of DNA, followed by cell division:", options: { a: "Life cycle", b: "Mitosis", c: "Meiosis", d: "Cell cycle" }, answer: "d" },
+            { id: 16, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Interphase is a part of cell cycle which include all of the following except:", options: { a: "G-1 PHASE", b: "G-2 PHASE", c: "S-PHASE", d: "MITOTIC PHASE" }, answer: "d" },
+            { id: 17, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "DNA replication takes place during:", options: { a: "G-1 PHASE", b: "G-2 PHASE", c: "S-PHASE", d: "MITOTIC PHASE" }, answer: "c" },
+            { id: 18, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "During anaphase of mitosis the following events takes place:", options: { a: "Chromosomes line up along the equator", b: "Nuclear membrane breaks down", c: "Sister chromatids move to opposite poles", d: "All of the above" }, answer: "c" },
+            { id: 19, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Importance of mitosis includes all of the following except:", options: { a: "Transfer of Genetic information", b: "Genetic information changed", c: "Growth and development", d: "Healing of wounds" }, answer: "b" },
+            { id: 20, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Crossing over of homologous chromosomes occurs in:", options: { a: "Prophase I of meiosis", b: "Metaphase I of meiosis", c: "Prophase II of meiosis", d: "Anaphase I of meiosis" }, answer: "a" },
+            { id: 21, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Independent assortment of chromosomes takes place in:", options: { a: "Prophase I of meiosis", b: "Metaphase I of meiosis", c: "Prophase II of meiosis", d: "Anaphase I of meiosis" }, answer: "b" },
+            { id: 22, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Importance of meiosis includes all of the following except:", options: { a: "Changes diploid cells to haploid cells", b: "Important for species maintenance", c: "Results in genetic diversity", d: "Takes place only in somatic cells" }, answer: "d" },
+            { id: 23, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Is an equational division analogous to mitosis, in which the sister chromatids are segregated, creating four haploid daughter cells:", options: { a: "Meiosis I", b: "Meiosis II", c: "Prophase I of meiosis", d: "Metaphase I of meiosis" }, answer: "b" },
+            { id: 24, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Exchange and separate linked genes to produce new combinations, it's an important source of genetic variation:", options: { a: "Chiasmata", b: "Independent assortment", c: "Crossing over", d: "Tetrad" }, answer: "c" },
+            { id: 25, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Is the distances between genes which determines the location of each gene on the chromosome:", options: { a: "Genetic map", b: "Karyotype", c: "Crossing over", d: "Gene sequencing" }, answer: "a" },
+            { id: 26, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Are the informational parts of nucleotides:", options: { a: "Pentose sugar", b: "Nitrogenous base", c: "Phosphate group", d: "All of the above" }, answer: "b" },
+            { id: 27, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "During DNA Replication each new DNA double helix conserves half of the original:", options: { a: "Conservative", b: "Semiconservative", c: "Dispersive", d: "None of the above" }, answer: "b" },
+            { id: 28, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Add short primer to template strand during DNA replication:", options: { a: "Ligase", b: "Helicase", c: "Primase", d: "SSBP" }, answer: "c" },
+            { id: 29, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Breaks the hydrogen bonds and unwinds the double helix:", options: { a: "Ligase", b: "Helicase", c: "Primase", d: "SSBP" }, answer: "b" },
+            { id: 30, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Seals the entire sugar phosphate backbone and joins Okazaki fragments:", options: { a: "Ligase", b: "Helicase", c: "Primase", d: "SSBP" }, answer: "a" },
+            { id: 31, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Holds the two single strands apart providing single-stranded DNA templates:", options: { a: "Ligase", b: "Helicase", c: "Primase", d: "SSBP" }, answer: "d" },
+            { id: 32, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "A short piece of RNA added at the start of each segment of DNA to be replicated:", options: { a: "RNA primer", b: "DNA primer", c: "DNA probe", d: "All of the above" }, answer: "a" },
+            { id: 33, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "DNA polymerase has all the following functions except:", options: { a: "Proofreading", b: "Repairing", c: "Priming", d: "Elongation" }, answer: "c" },
+            { id: 34, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "DNA and RNA differences include all of the following except:", options: { a: "DNA is double-stranded; RNA is usually single-stranded", b: "DNA nucleotides include deoxyribose; RNA nucleotides have ribose", c: "DNA nucleotides include the pyrimidine uracil, whereas RNA has thymine", d: "DNA stores and carries genetic information; RNA helps in protein synthesis" }, answer: "c" },
+            { id: 35, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Certain rRNAs catalyze the formation of the peptide bonds between amino acids. Such an RNA with enzymatic function is called:", options: { a: "t-RNA", b: "m-RNA", c: "Ribozyme", d: "None of the above" }, answer: "c" },
+            { id: 36, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Proteins that initiate transcription they recognize specific sequences in the RNA promoter region of a gene and form a pocket that allows RNA polymerase to bind and begin:", options: { a: "Growth Factors", b: "Transcription Factors", c: "Hormones", d: "All of the above" }, answer: "b" },
+            { id: 37, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "A special sequence that signals the start of the gene:", options: { a: "Primer", b: "Promoter", c: "Probe", d: "Terminator" }, answer: "b" },
+            { id: 38, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Is a sequence in the DNA indicates where the RNA-encoding region ends:", options: { a: "Primer", b: "Promoter", c: "Probe", d: "Terminator" }, answer: "d" },
+            { id: 39, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "A protein complex that cuts introns out and attaches exons to each other to form the mature mRNA that exits the nucleus:", options: { a: "Spliceosome", b: "Peroxisome", c: "Lysosome", d: "snRNPs" }, answer: "a" },
+            { id: 40, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "The mechanism of combining exons of a gene in different ways:", options: { a: "Spliceosome", b: "Splicing", c: "Alternate splicing", d: "None of the above" }, answer: "c" },
+            { id: 41, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Maturing of the message means that:", options: { a: "Methylated cap is added to 5' end of mRNA", b: "Poly A tail is added to 3' end of mRNA", c: "Introns are spliced out", d: "All of the above" }, answer: "d" },
+            { id: 42, source: 'Genetics Exam', section: 'Q2 • MCQ', type: 'mcq', question: "Particular mRNA codons correspond to particular amino acids. This correspondence between the chemical languages of mRNA and protein is the:", options: { a: "mRNA codon", b: "tRNA anticodon", c: "Genetic code", d: "Gene map" }, answer: "c" }
+        ];
+
+        // ================= QUESTION BANK 3: CHROMOSOMAL ABERRATIONS (30 MCQ: 10 Easy, 10 Medium, 10 Hard) =================
+        const ABERRATIONS_DATA = [
+            // EASY (10 Questions)
+            { id: 1, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "A variation in the number or structure of the normal karyotype is called:", options: { a: "Chromosomal aberrations", b: "Gene mutation", c: "Transcription", d: "Translation" }, answer: "a", explanation: "Chromosomal aberrations (abnormalities) are variations in the number or structure of the normal karyotype." },
+            { id: 2, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Which type of chromosomal abnormality involves a change in the number of chromosomes with normal structure?", options: { a: "Structural", b: "Numerical (heteroploidy)", c: "Deletion", d: "Inversion" }, answer: "b", explanation: "Numerical abnormalities (heteroploidy) change chromosome number while keeping chromosome structure normal." },
+            { id: 3, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Down syndrome is caused by:", options: { a: "Trisomy 13", b: "Trisomy 18", c: "Trisomy 21", d: "Monosomy X" }, answer: "c", explanation: "Down syndrome is an autosomal trisomy caused by an extra copy of chromosome 21 (47, +21)." },
+            { id: 4, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "The karyotype of Klinefelter syndrome is:", options: { a: "45, XO", b: "47, XXY", c: "47, XXX", d: "47, XY+21" }, answer: "b", explanation: "Klinefelter syndrome is a sex chromosome trisomy in males with karyotype 47, XXY." },
+            { id: 5, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "The karyotype of Turner syndrome is:", options: { a: "45, XO", b: "47, XXY", c: "47, XXX", d: "46, XX" }, answer: "a", explanation: "Turner syndrome (Monosomy X) has a single X chromosome (45, XO)." },
+            { id: 6, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Which syndrome is known as Trisomy 18?", options: { a: "Down syndrome", b: "Patau syndrome", c: "Edward syndrome", d: "Turner syndrome" }, answer: "c", explanation: "Edward syndrome is caused by Trisomy 18." },
+            { id: 7, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Which syndrome is known as Trisomy 13?", options: { a: "Patau syndrome", b: "Edward syndrome", c: "Klinefelter syndrome", d: "Prader-Willi syndrome" }, answer: "a", explanation: "Patau syndrome is caused by Trisomy 13." },
+            { id: 8, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "What is the chromosome number in Triploidy (3n) in humans?", options: { a: "46", b: "47", c: "69", d: "92" }, answer: "c", explanation: "Triploidy (3n) is three times the haploid number (23 × 3 = 69 chromosomes)." },
+            { id: 9, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Deletion occurs when:", options: { a: "A chromosome breaks and some genetic material is lost", b: "A piece of chromosome is duplicated", c: "A segment rotates 180°", d: "Two non-homologous chromosomes exchange parts" }, answer: "a", explanation: "Deletion is a structural abnormality where a chromosome breaks and genetic material is lost." },
+            { id: 10, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'easy', type: 'mcq', question: "Which statement about Triple X syndrome (47, XXX) is correct?", options: { a: "Affects males only with severe mental retardation", b: "Affected girls are taller than average and physically normal, and may be fertile or sterile", c: "Always lethal before birth", d: "Caused by a deletion on chromosome 15" }, answer: "b", explanation: "Females with Triple X (47, XXX) are typically taller than average, physically normal, and may be fertile or sterile." },
+
+            // MEDIUM (10 Questions)
+            { id: 11, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Failure of paired chromosomes or sister chromatids to separate during cell division is called:", options: { a: "Anaphase-lag", b: "Non-disjunction", c: "Translocation", d: "Crossing-over" }, answer: "b", explanation: "Non-disjunction is the failure of homologous chromosomes (MI) or sister chromatids (MII) to separate." },
+            { id: 12, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Delayed movement of a chromosome during the anaphase stage produces monosomy and trisomy cells. This is called:", options: { a: "Non-disjunction", b: "Anaphase-lag", c: "Mosaicism", d: "Euploidy" }, answer: "b", explanation: "Anaphase-lag refers to delayed chromosome movement at anaphase, resulting in monosomy and trisomy cells." },
+            { id: 13, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Which clinical feature is characteristic of Patau syndrome (Trisomy 13)?", options: { a: "Webbed neck & streak ovaries", b: "Cleft lip/palate and polydactyly", c: "Tall stature and gynecomastia", d: "Simian crease and upward slanting eyes" }, answer: "b", explanation: "Patau syndrome (Trisomy 13) features small eyes, cleft lip/palate, polydactyly, heart anomalies, and severe mental retardation." },
+            { id: 14, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Webbed neck (nuchal fold), wide-spaced nipples, streak ovaries, and normal intelligence are classic features of:", options: { a: "Klinefelter syndrome", b: "Triple X syndrome", c: "Turner syndrome (45, XO)", d: "Down syndrome" }, answer: "c", explanation: "These are the classic clinical features of Turner syndrome (45, XO)." },
+            { id: 15, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Translocation between the long arm of chromosome 22 and chromosome 9 produces the Philadelphia chromosome, which causes:", options: { a: "Charcot-Marie-Tooth disorder", b: "Prader-Willi syndrome", c: "Myelogenous leukemia", d: "Fragile X syndrome" }, answer: "c", explanation: "The t(9;22) reciprocal translocation creates the Philadelphia chromosome, causing myelogenous leukemia." },
+            { id: 16, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Which disorder is caused by a duplication on the short arm of chromosome 17 (17p12)?", options: { a: "Charcot-Marie-Tooth (CMT) disorder", b: "Prader-Willi syndrome", c: "Down syndrome", d: "Turner syndrome" }, answer: "a", explanation: "Charcot-Marie-Tooth (CMT) disorder is caused by a duplication in the 17p12 region." },
+            { id: 17, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "Prader-Willi syndrome (hypotonia, obesity, hypogonadism, small hands & feet) is caused by:", options: { a: "Duplication on 17p12", b: "Interstitial deletion on 15q11.2", c: "Reciprocal translocation t(9;22)", d: "Fragile site at Xq27" }, answer: "b", explanation: "Prader-Willi syndrome results from an interstitial deletion on the long arm of chromosome 15: del(15q11.2)." },
+            { id: 18, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "In Tandem duplication, the sequence of the duplicated segment is:", options: { a: "Similar to the original segment", b: "Reverse to the original segment", c: "On the other arm of the chromosome", d: "On a non-homologous chromosome" }, answer: "a", explanation: "In tandem duplication, the duplicated genes keep the same sequence/order as the original segment." },
+            { id: 19, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "A Ring chromosome arises from:", options: { a: "Transverse separation of the centromere", b: "Breaks in both ends of a chromosome with loss of terminal ends and fusion", c: "Two breaks and 180° rotation", d: "Failure of separation during Meiosis I" }, answer: "b", explanation: "Breaks at both terminal ends lead to loss of those ends and fusion of the broken ends into a ring." },
+            { id: 20, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'medium', type: 'mcq', question: "In Fragile X syndrome, the gap/break occurs at which locus?", options: { a: "15q11.2", b: "17p12", c: "Xq27", d: "21q22" }, answer: "c", explanation: "Fragile X syndrome involves a fragile site (gap) at the distal end of the long arm of the X chromosome (Xq27), affecting males while females are carriers." },
+
+            // HARD (10 Questions)
+            { id: 30, source: 'Chromosomal Aberrations', section: 'MCQ', difficulty: 'hard', type: 'mcq', question: "Which characteristic feature best differentiates Edward syndrome (Trisomy 18) from Down syndrome (Trisomy 21)?", options: { a: "Overlapping fingers, prominent forehead, and most die early in life", b: "Simian crease and protruding tongue", c: "Cleft lip/palate and polydactyly", d: "Webbed neck and wide-spaced nipples" }, answer: "a", explanation: "Edward syndrome (Trisomy 18) is distinguished by overlapping fingers, prominent forehead, low-set malformed ears, and early lethality." }
+        ];
+
+        // ================= QUESTION BANK 4: CHROMOSOMAL ABERRATIONS T/F (15 NEW: 5 Easy, 5 Medium, 5 Hard) =================
+        const ABERRATIONS_TF_DATA = [
+            // EASY (5 Questions)
+            { id: 31, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'easy', type: 'tf', question: "Aneuploidy refers to the loss or gain of one or two chromosomes.", answer: "T", correction: "", explanation: "Source: Slide 5 — Aneuploidy is the loss or gain of one or two chromosomes." },
+            { id: 32, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'easy', type: 'tf', question: "Down syndrome is caused by Trisomy 18.", answer: "F", correction: "Down syndrome is Trisomy 21; Trisomy 18 is Edward syndrome.", explanation: "Down syndrome is Trisomy 21; Trisomy 18 is Edward syndrome." },
+            { id: 33, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'easy', type: 'tf', question: "Klinefelter syndrome has the karyotype 47, XXY.", answer: "T", correction: "", explanation: "Source: Slide 7/13 — Klinefelter syndrome is characterized by karyotype 47, XXY." },
+            { id: 34, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'easy', type: 'tf', question: "Monosomy of autosomes in humans usually results in normal survival.", answer: "F", correction: "Autosomal monosomy is lethal (dies).", explanation: "Autosomal monosomy is lethal in humans; only Monosomy X (Turner syndrome) survives." },
+            { id: 35, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'easy', type: 'tf', question: "Deletions occur when a chromosome breaks and some genetic material is lost.", answer: "T", correction: "", explanation: "Source: Slide 24 — Deletions occur when a chromosome breaks and some genetic material is lost." },
+
+            // MEDIUM (5 Questions)
+            { id: 36, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'medium', type: 'tf', question: "Anaphase-lag (delayed movement of a chromosome at anaphase) produces two types of cells: monosomy and trisomy.", answer: "T", correction: "", explanation: "Source: Slide 5 — Delayed movement of a chromosome at anaphase (anaphase-lag) produces monosomy and trisomy cells." },
+            { id: 37, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'medium', type: 'tf', question: "A patient with Patau syndrome (Trisomy 13) typically presents with overlapping fingers and a prominent forehead.", answer: "F", correction: "Those are classic features of Edward syndrome (Trisomy 18). Patau syndrome features cleft lip/palate, small eyes, and polydactyly.", explanation: "Overlapping fingers and a prominent forehead are classic features of Edward syndrome (Trisomy 18). Patau syndrome features cleft lip/palate, small eyes, and polydactyly." },
+            { id: 38, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'medium', type: 'tf', question: "Mosaicism occurs when non-disjunction happens shortly after zygote formation (during mitosis/1st cleavage), leading to two cell lines (normal 46 and trisomic 47).", answer: "T", correction: "", explanation: "Source: Slide 11 — Post-zygotic mitotic non-disjunction produces surviving normal (46) and trisomic (47) cell lines, while the monosomic (45) cell dies." },
+            { id: 39, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'medium', type: 'tf', question: "Turner syndrome (45, XO) is characterized by tall stature, gynecomastia, and infertility in males.", answer: "F", correction: "Those are features of Klinefelter syndrome; Turner syndrome affects females with webbed neck, streak ovaries, and wide-spaced nipples.", explanation: "Tall stature, gynecomastia, and male infertility describe Klinefelter syndrome (47, XXY). Turner syndrome affects females (webbed neck, streak ovaries, wide-spaced nipples)." },
+            { id: 40, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'medium', type: 'tf', question: "A ring chromosome arises from breaks in both ends of a chromosome, loss of terminal ends, and fusion of the broken ends into a circular structure.", answer: "T", correction: "", explanation: "Source: Slide 26 — Breaks at both ends cause loss of terminal ends and fusion into a circular ring chromosome." },
+
+            // HARD (5 Questions)
+            { id: 41, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'hard', type: 'tf', question: "If non-disjunction occurs in Meiosis I (MI), fertilization with a normal gamete produces 2 normal cells, 1 monosomic, and 1 trisomic cell.", answer: "F", correction: "Non-disjunction in MI produces NO normal cells—only monosomic (45) and trisomic (47) gametes. Non-disjunction in MII produces 2 normal, 1 monosomic, and 1 trisomic.", explanation: "Non-disjunction in MI produces NO normal cells—only monosomic (45) and trisomic (47) gametes. Non-disjunction in MII produces 2 normal, 1 monosomic, and 1 trisomic." },
+            { id: 42, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'hard', type: 'tf', question: "The Philadelphia chromosome, associated with myelogenous leukemia, results from a reciprocal translocation between the long arms of chromosomes 9 and 22.", answer: "T", correction: "", explanation: "Source: Slide 19 — t(9;22) reciprocal translocation creates the Philadelphia chromosome, causing myelogenous leukemia." },
+            { id: 43, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'hard', type: 'tf', question: "In Centric fusion (Robertsonian translocation), breaks occur near the centromere in non-homologous chromosomes, producing a dicentric chromosome and an acentric fragment that is lost.", answer: "T", correction: "", explanation: "Source: Slide 20 — Breaks just above the centromere yield a dicentric chromosome (two centromeres) and an acentric fragment that is lost." },
+            { id: 44, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'hard', type: 'tf', question: "In a reverse tandem duplication, the duplicated segment is located away from the original segment on the other arm of the chromosome.", answer: "F", correction: "That is Reverse Displaced duplication. In Reverse Tandem, the duplicated segment is adjacent to the original segment in reverse order.", explanation: "That describes Reverse Displaced duplication. In Reverse Tandem duplication, the duplicated segment is adjacent to the original segment in reverse order." },
+            { id: 45, source: 'Chromosomal Aberrations', section: 'T/F', difficulty: 'hard', type: 'tf', question: "An isochromosome is formed when a chromosome separates longitudinally at the centromere instead of transversally.", answer: "F", correction: "It separates transversally at the centromere instead of longitudinally, resulting in two identical arms—either two p arms or two q arms.", explanation: "An isochromosome forms via transverse (not longitudinal) separation at the centromere, creating two identical arms (two p arms or two q arms)." }
+        ];
+
+        const ALL_ABERRATIONS_DATA = [...ABERRATIONS_DATA, ...ABERRATIONS_TF_DATA];
+
+        // Remove Cell Cycle, Mitosis, and Meiosis questions from Genetics Exam
+        const EXCLUDED_Q1_IDS = new Set([15, 16, 17, 18, 19, 20, 21]);
+        const EXCLUDED_Q2_IDS = new Set([15, 16, 17, 18, 19, 20, 21, 22, 23]);
+        const FILTERED_Q1_DATA = Q1_DATA.filter(q => !EXCLUDED_Q1_IDS.has(q.id)); // 35 T/F
+        const FILTERED_Q2_DATA = Q2_DATA.filter(q => !EXCLUDED_Q2_IDS.has(q.id)); // 33 MCQ
+
+        // Merged into ONE unified exam split cleanly into T/F (50) and MCQ (63)
+        const ALL_TF_QUESTIONS = [...FILTERED_Q1_DATA, ...ABERRATIONS_TF_DATA]; // 50 T/F
+        const ALL_MCQ_QUESTIONS = [...FILTERED_Q2_DATA, ...ABERRATIONS_DATA];   // 63 MCQ
+
+        // ================= APP STATE =================
+        let currentMode = 'all';
+        let activeQuestions = [];
+        let userAnswers = {};
+        let currentIndex = 0;
+        let instantFeedback = true;
+        let shuffleEnabled = false;
+        let timerEnabled = true;
+        let timerInterval = null;
+        let elapsedSeconds = 0;
+        let currentReviewFilter = 'all';
+
+        // ================= THEME =================
+        function toggleTheme() {
+            const html = document.documentElement;
+            if (html.classList.contains('dark')) {
+                html.classList.remove('dark');
+                html.classList.add('light');
+                localStorage.setItem('exam-theme', 'light');
+            } else {
+                html.classList.remove('light');
+                html.classList.add('dark');
+                localStorage.setItem('exam-theme', 'dark');
+            }
+        }
+        (function initTheme() {
+            if (localStorage.getItem('exam-theme') === 'dark') {
+                document.documentElement.classList.remove('light');
+                document.documentElement.classList.add('dark');
+            }
+        })();
+
+        // ================= UTILITIES =================
+        function shuffleArray(arr) {
+            const copy = [...arr];
+            for (let i = copy.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [copy[i], copy[j]] = [copy[j], copy[i]];
+            }
+            return copy;
+        }
+
+        function formatTime(sec) {
+            const m = String(Math.floor(sec / 60)).padStart(2, '0');
+            const s = String(sec % 60).padStart(2, '0');
+            return `${m}:${s}`;
+        }
+
+        function startTimer() {
+            stopTimer();
+            elapsedSeconds = 0;
+            const badge = document.getElementById('timer-badge');
+            if (!timerEnabled) {
+                badge.classList.add('hidden');
+                return;
+            }
+            badge.classList.remove('hidden');
+            badge.textContent = '00:00';
+            timerInterval = setInterval(() => {
+                elapsedSeconds++;
+                badge.textContent = formatTime(elapsedSeconds);
+            }, 1000);
+        }
+
+        function stopTimer() {
+            if (timerInterval) {
+                clearInterval(timerInterval);
+                timerInterval = null;
+            }
+        }
+
+        function showScreen(id) {
+            ['home-screen', 'exam-screen', 'results-screen'].forEach(s => {
+                document.getElementById(s).classList.add('hidden');
+            });
+            document.getElementById(id).classList.remove('hidden');
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function goHome() {
+            stopTimer();
+            showScreen('home-screen');
+        }
+
+        // ================= START EXAM =================
+        function startExam(mode) {
+            currentMode = mode;
+            instantFeedback = document.getElementById('toggle-instant').checked;
+            shuffleEnabled = document.getElementById('toggle-shuffle').checked;
+            timerEnabled = document.getElementById('toggle-timer').checked;
+            userAnswers = {};
+            currentIndex = 0;
+
+            let list = [];
+            let label = '';
+
+            if (mode === 'all') {
+                const tfPart = shuffleEnabled ? shuffleArray(ALL_TF_QUESTIONS) : ALL_TF_QUESTIONS;
+                const mcqPart = shuffleEnabled ? shuffleArray(ALL_MCQ_QUESTIONS) : ALL_MCQ_QUESTIONS;
+                list = [...tfPart, ...mcqPart]; // T/F (50) then MCQ (63)
+                label = 'الاختبار الشامل الموحد (113 سؤال)';
+            } else if (mode === 'tf') {
+                list = shuffleEnabled ? shuffleArray(ALL_TF_QUESTIONS) : [...ALL_TF_QUESTIONS];
+                label = 'قسم صح أم خطأ • T/F (50 سؤال)';
+            } else if (mode === 'mcq') {
+                list = shuffleEnabled ? shuffleArray(ALL_MCQ_QUESTIONS) : [...ALL_MCQ_QUESTIONS];
+                label = 'قسم اختيار من متعدد • MCQ (63 سؤال)';
+            }
+
+            activeQuestions = list;
+            document.getElementById('exam-mode-label').textContent = label;
+
+            const liveScore = document.getElementById('live-score-container');
+            if (instantFeedback) liveScore.classList.remove('hidden');
+            else liveScore.classList.add('hidden');
+
+            document.getElementById('question-navigator').classList.add('hidden');
+            startTimer();
+            renderQuestion();
+            updateProgressUI();
+            showScreen('exam-screen');
+        }
+
+        function restartCurrentMode() {
+            startExam(currentMode);
+        }
+
+        // ================= RENDER QUESTION =================
+        function renderQuestion() {
+            const q = activeQuestions[currentIndex];
+            const selected = userAnswers[currentIndex];
+            const total = activeQuestions.length;
+
+            // Source & Section Badge
+            const sourceBadge = document.getElementById('q-source-badge');
+            sourceBadge.textContent = q.source;
+            sourceBadge.className = q.source === 'Chromosomal Aberrations'
+                ? 'text-xs font-bold px-3 py-1 rounded-full bg-teal-100 dark:bg-teal-900/50 text-teal-700 dark:text-teal-300'
+                : 'text-xs font-bold px-3 py-1 rounded-full bg-ocean-100 dark:bg-ocean-900/50 text-ocean-700 dark:text-ocean-300';
+
+            // Type Badge
+            const typeBadge = document.getElementById('q-type-badge');
+            if (typeBadge) {
+                typeBadge.textContent = q.type === 'tf' ? 'T/F' : 'MCQ';
+                typeBadge.className = q.type === 'tf'
+                    ? 'text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-100 dark:bg-indigo-900/50 text-indigo-700 dark:text-indigo-300'
+                    : 'text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-200';
+            }
+
+            // Difficulty Badge
+            const diffBadge = document.getElementById('q-difficulty-badge');
+            if (q.difficulty) {
+                const map = {
+                    easy: { text: 'سهل • Easy', cls: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300' },
+                    medium: { text: 'متوسط • Medium', cls: 'bg-amber-100 text-amber-700 dark:bg-amber-900/50 dark:text-amber-300' },
+                    hard: { text: 'صعب • Hard', cls: 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300' }
+                };
+                diffBadge.textContent = map[q.difficulty].text;
+                diffBadge.className = `text-xs font-bold px-2.5 py-1 rounded-full ${map[q.difficulty].cls}`;
+            } else {
+                diffBadge.className = 'hidden';
+            }
+
+            document.getElementById('q-number-badge').textContent = `Question #${currentIndex + 1} / ${total}`;
+            document.getElementById('q-text').textContent = q.question;
+
+            // Options
+            const optContainer = document.getElementById('options-container');
+            optContainer.innerHTML = '';
+
+            const entries = q.type === 'tf'
+                ? [['T', 'True (صح)'], ['F', 'False (خطأ)']]
+                : Object.entries(q.options);
+
+            entries.forEach(([key, label]) => {
+                const btn = document.createElement('button');
+                let stateClasses = 'bg-slate-50 hover:bg-slate-100 dark:bg-slate-700/40 dark:hover:bg-slate-700 border-slate-200 dark:border-slate-600 text-slate-800 dark:text-slate-100';
+
+                if (selected !== undefined) {
+                    if (instantFeedback) {
+                        if (key === q.answer) {
+                            stateClasses = 'bg-emerald-50 dark:bg-emerald-900/35 border-emerald-500 text-emerald-800 dark:text-emerald-200 font-semibold';
+                        } else if (key === selected && key !== q.answer) {
+                            stateClasses = 'bg-rose-50 dark:bg-rose-900/35 border-rose-500 text-rose-800 dark:text-rose-200';
+                        } else {
+                            stateClasses = 'bg-slate-50/60 dark:bg-slate-800/40 border-slate-200 dark:border-slate-700 text-slate-400 dark:text-slate-500';
+                        }
+                    } else if (key === selected) {
+                        stateClasses = 'bg-ocean-50 dark:bg-ocean-900/35 border-ocean-500 text-ocean-800 dark:text-ocean-200 font-semibold';
+                    }
+                }
+
+                btn.className = `w-full text-left px-4 py-3.5 rounded-2xl border-2 transition flex items-center justify-between gap-3 ${stateClasses}`;
+                btn.onclick = () => selectAnswer(key);
+                const prefix = q.type === 'tf' ? key : key.toUpperCase();
+                btn.innerHTML = `
+                    <span class="flex items-center gap-3">
+                        <span class="w-7 h-7 rounded-xl bg-white/80 dark:bg-slate-800/80 border border-slate-300/60 dark:border-slate-600 flex items-center justify-center text-xs font-extrabold shrink-0">${prefix}</span>
+                        <span class="text-sm sm:text-base">${label}</span>
+                    </span>
+                    ${selected !== undefined && instantFeedback && key === q.answer ? '<span class="text-emerald-600 dark:text-emerald-400 font-extrabold">✓</span>' : ''}
+                    ${selected !== undefined && instantFeedback && key === selected && key !== q.answer ? '<span class="text-rose-600 dark:text-rose-400 font-extrabold">✕</span>' : ''}
+                `;
+                optContainer.appendChild(btn);
+            });
+
+            // Instant Feedback Box
+            const fbBox = document.getElementById('feedback-box');
+            const fbTitle = document.getElementById('feedback-title');
+            const fbExp = document.getElementById('feedback-explanation');
+
+            if (selected !== undefined && instantFeedback) {
+                const isCorrect = selected === q.answer;
+                fbBox.classList.remove('hidden');
+                if (isCorrect) {
+                    fbBox.className = 'mt-6 p-4 rounded-2xl border bg-emerald-50 dark:bg-emerald-900/30 border-emerald-300 dark:border-emerald-700 text-emerald-800 dark:text-emerald-200';
+                    fbTitle.textContent = '✓ Correct Answer! — إجابة صحيحة';
+                } else {
+                    const correctText = q.type === 'tf'
+                        ? (q.answer === 'T' ? 'True' : 'False')
+                        : `${q.answer.toUpperCase()}) ${q.options[q.answer]}`;
+                    fbBox.className = 'mt-6 p-4 rounded-2xl border bg-rose-50 dark:bg-rose-900/30 border-rose-300 dark:border-rose-700 text-rose-800 dark:text-rose-200';
+                    fbTitle.textContent = `✕ Wrong! Correct answer: ${correctText}`;
+                }
+
+                if (q.explanation) {
+                    fbExp.textContent = `Explanation: ${q.explanation}`;
+                    fbExp.classList.remove('hidden');
+                } else if (q.type === 'tf' && q.correction) {
+                    fbExp.textContent = `Correction: ${q.correction}`;
+                    fbExp.classList.remove('hidden');
+                } else {
+                    fbExp.classList.add('hidden');
+                }
+            } else {
+                fbBox.classList.add('hidden');
+            }
+
+            // Prev / Next Buttons
+            document.getElementById('btn-prev').disabled = currentIndex === 0;
+            document.getElementById('btn-next-label').textContent = currentIndex === total - 1 ? 'إنهاء وعرض النتيجة' : 'التالي';
+        }
+
+        function selectAnswer(key) {
+            userAnswers[currentIndex] = key;
+            renderQuestion();
+            updateProgressUI();
+            if (!document.getElementById('question-navigator').classList.contains('hidden')) {
+                renderNavigator();
+            }
+        }
+
+        function nextQuestion() {
+            if (currentIndex < activeQuestions.length - 1) {
+                currentIndex++;
+                renderQuestion();
+                updateProgressUI();
+            } else {
+                finishExam();
+            }
+        }
+
+        function prevQuestion() {
+            if (currentIndex > 0) {
+                currentIndex--;
+                renderQuestion();
+                updateProgressUI();
+            }
+        }
+
+        function updateProgressUI() {
+            const total = activeQuestions.length;
+            const answeredKeys = Object.keys(userAnswers);
+            const answeredCount = answeredKeys.length;
+            const correctCount = answeredKeys.filter(i => userAnswers[i] === activeQuestions[i].answer).length;
+
+            document.getElementById('progress-label').textContent = `سؤال ${currentIndex + 1} من ${total}`;
+            document.getElementById('answered-label').textContent = `تمت الإجابة: ${answeredCount}`;
+            document.getElementById('progress-bar').style.width = `${Math.max(2, ((currentIndex + 1) / total) * 100)}%`;
+
+            if (instantFeedback) {
+                document.getElementById('live-score').textContent = correctCount;
+                document.getElementById('live-answered').textContent = answeredCount;
+            }
+        }
+
+        // ================= QUESTION NAVIGATOR =================
+        function toggleNavigator() {
+            const nav = document.getElementById('question-navigator');
+            nav.classList.toggle('hidden');
+            if (!nav.classList.contains('hidden')) renderNavigator();
+        }
+
+        function renderNavigator() {
+            const grid = document.getElementById('nav-grid');
+            grid.innerHTML = '';
+
+            const tfItems = activeQuestions.map((q, idx) => ({ q, idx })).filter(x => x.q.type === 'tf');
+            const mcqItems = activeQuestions.map((q, idx) => ({ q, idx })).filter(x => x.q.type === 'mcq');
+
+            const buildGroup = (title, items) => {
+                if (items.length === 0) return;
+                const wrapper = document.createElement('div');
+                wrapper.className = 'space-y-1.5';
+                const heading = document.createElement('div');
+                heading.className = 'text-xs font-extrabold text-slate-700 dark:text-slate-200 px-1';
+                heading.textContent = `${title} (${items.length})`;
+                wrapper.appendChild(heading);
+
+                const cells = document.createElement('div');
+                cells.className = 'grid grid-cols-7 sm:grid-cols-10 md:grid-cols-14 gap-1.5';
+                items.forEach(({ q, idx }) => {
+                    const btn = document.createElement('button');
+                    const ans = userAnswers[idx];
+                    let cls = 'bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300';
+                    if (idx === currentIndex) {
+                        cls = 'bg-teal-600 text-white ring-2 ring-teal-300 dark:ring-teal-500';
+                    } else if (ans !== undefined) {
+                        if (instantFeedback) {
+                            cls = ans === q.answer ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white';
+                        } else {
+                            cls = 'bg-ocean-500 text-white';
+                        }
+                    }
+                    btn.className = `h-8 rounded-lg text-xs font-bold transition hover:opacity-85 ${cls}`;
+                    btn.textContent = idx + 1;
+                    btn.onclick = () => {
+                        currentIndex = idx;
+                        renderQuestion();
+                        updateProgressUI();
+                        renderNavigator();
+                    };
+                    cells.appendChild(btn);
+                });
+                wrapper.appendChild(cells);
+                grid.appendChild(wrapper);
+            };
+
+            buildGroup('أسئلة صح أم خطأ (T/F)', tfItems);
+            buildGroup('أسئلة اختيار من متعدد (MCQ)', mcqItems);
+        }
+
+        // ================= RESULTS =================
+        function finishExam() {
+            stopTimer();
+            const total = activeQuestions.length;
+            let correct = 0;
+            let wrong = 0;
+
+            activeQuestions.forEach((q, idx) => {
+                if (userAnswers[idx] === q.answer) correct++;
+                else wrong++;
+            });
+
+            const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+            document.getElementById('res-percent').textContent = `${percent}%`;
+            document.getElementById('res-correct').textContent = correct;
+            document.getElementById('res-wrong').textContent = wrong;
+            document.getElementById('res-time').textContent = timerEnabled ? formatTime(elapsedSeconds) : '--:--';
+
+            let msg = '';
+            if (percent >= 90) msg = 'ممتاز جداً! إتقان رائع للمادة 🌟';
+            else if (percent >= 75) msg = 'جيد جداً! أداء قوي، راجع الأخطاء القليلة بالأسفل 💪';
+            else if (percent >= 50) msg = 'جيد، تحتاج لمراجعة سريعة للأسئلة الخاطئة 📚';
+            else msg = 'لا بأس، هذه فرصة رائعة للمذاكرة وتثبيت المعلومات ✨';
+            document.getElementById('result-message').textContent = msg;
+
+            // Section breakdown (T/F vs MCQ)
+            const tfQs = activeQuestions.map((q, i) => ({ q, i })).filter(x => x.q.type === 'tf');
+            const mcqQs = activeQuestions.map((q, i) => ({ q, i })).filter(x => x.q.type === 'mcq');
+            const sectionBd = document.getElementById('section-breakdown');
+            if (tfQs.length > 0 || mcqQs.length > 0) {
+                const tfCard = document.getElementById('bd-tf-card');
+                const mcqCard = document.getElementById('bd-mcq-card');
+                if (tfQs.length > 0) {
+                    const tfCorrect = tfQs.filter(x => userAnswers[x.i] === x.q.answer).length;
+                    document.getElementById('bd-tf-score').textContent = `${tfCorrect} / ${tfQs.length}`;
+                    tfCard.classList.remove('hidden');
+                } else tfCard.classList.add('hidden');
+                if (mcqQs.length > 0) {
+                    const mcqCorrect = mcqQs.filter(x => userAnswers[x.i] === x.q.answer).length;
+                    document.getElementById('bd-mcq-score').textContent = `${mcqCorrect} / ${mcqQs.length}`;
+                    mcqCard.classList.remove('hidden');
+                } else mcqCard.classList.add('hidden');
+                sectionBd.classList.remove('hidden');
+            } else {
+                sectionBd.classList.add('hidden');
+            }
+
+            // Difficulty breakdown
+            const stats = { easy: [0, 0], medium: [0, 0], hard: [0, 0] };
+            let hasDiff = false;
+            activeQuestions.forEach((q, idx) => {
+                if (q.difficulty) {
+                    hasDiff = true;
+                    stats[q.difficulty][1]++;
+                    if (userAnswers[idx] === q.answer) stats[q.difficulty][0]++;
+                }
+            });
+            const diffBd = document.getElementById('difficulty-breakdown');
+            if (hasDiff) {
+                ['easy', 'medium', 'hard'].forEach(lvl => {
+                    const card = document.getElementById(`bd-${lvl}-card`);
+                    const score = document.getElementById(`bd-${lvl}-score`);
+                    if (stats[lvl][1] > 0) {
+                        card.classList.remove('hidden');
+                        score.textContent = `${stats[lvl][0]} / ${stats[lvl][1]}`;
+                    } else {
+                        card.classList.add('hidden');
+                    }
+                });
+                diffBd.classList.remove('hidden');
+            } else {
+                diffBd.classList.add('hidden');
+            }
+
+            setReviewFilter('all');
+            showScreen('results-screen');
+        }
+
+        function setReviewFilter(filter) {
+            currentReviewFilter = filter;
+            const btnAll = document.getElementById('filter-all');
+            const btnWrong = document.getElementById('filter-wrong');
+            if (filter === 'all') {
+                btnAll.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-teal-600 text-white transition';
+                btnWrong.className = 'px-4 py-1.5 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition';
+            } else {
+                btnWrong.className = 'px-4 py-1.5 rounded-xl text-xs font-bold bg-rose-600 text-white transition';
+                btnAll.className = 'px-4 py-1.5 rounded-xl text-xs font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 transition';
+            }
+            renderReviewList();
+        }
+
+        function renderReviewList() {
+            const list = document.getElementById('review-list');
+            list.innerHTML = '';
+
+            const items = activeQuestions
+                .map((q, idx) => ({ q, idx, userAns: userAnswers[idx], isCorrect: userAnswers[idx] === q.answer }))
+                .filter(item => currentReviewFilter === 'all' || !item.isCorrect);
+
+            if (items.length === 0) {
+                list.innerHTML = `<div class="bg-white dark:bg-slate-800 rounded-2xl p-8 text-center text-emerald-600 dark:text-emerald-400 font-bold border border-emerald-200 dark:border-emerald-800">رائع! لا توجد أخطاء لعرضها 🎉</div>`;
+                return;
+            }
+
+            items.forEach(({ q, idx, userAns, isCorrect }) => {
+                const userAnsText = userAns === undefined
+                    ? 'Not answered'
+                    : (q.type === 'tf' ? (userAns === 'T' ? 'True' : 'False') : `${userAns.toUpperCase()}) ${q.options[userAns]}`);
+                const correctAnsText = q.type === 'tf'
+                    ? (q.answer === 'T' ? 'True' : 'False')
+                    : `${q.answer.toUpperCase()}) ${q.options[q.answer]}`;
+
+                const diffBadgeHtml = q.difficulty ? (() => {
+                    const map = {
+                        easy: 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300',
+                        medium: 'bg-amber-100 text-amber-700 dark:bg-amber-900/50 dark:text-amber-300',
+                        hard: 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'
+                    };
+                    const label = { easy: 'Easy', medium: 'Medium', hard: 'Hard' }[q.difficulty];
+                    return `<span class="text-[11px] font-bold px-2 py-0.5 rounded-full ${map[q.difficulty]}">${label}</span>`;
+                })() : '';
+
+                const sourceCls = q.source === 'Chromosomal Aberrations'
+                    ? 'bg-teal-100 text-teal-700 dark:bg-teal-900/50 dark:text-teal-300'
+                    : 'bg-ocean-100 text-ocean-700 dark:bg-ocean-900/50 dark:text-ocean-300';
+
+                const card = document.createElement('div');
+                card.className = `ltr-card bg-white dark:bg-slate-800 rounded-2xl p-5 border-2 ${isCorrect ? 'border-emerald-200 dark:border-emerald-800/70' : 'border-rose-200 dark:border-rose-800/70'} shadow-sm`;
+                card.innerHTML = `
+                    <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+                        <div class="flex items-center gap-2 flex-wrap">
+                            <span class="text-[11px] font-bold px-2.5 py-0.5 rounded-full ${sourceCls}">${q.source}</span>
+                            <span class="text-xs font-bold text-slate-500 dark:text-slate-400">#${idx + 1}</span>
+                            ${diffBadgeHtml}
+                        </div>
+                        <span class="text-xs font-bold px-2.5 py-0.5 rounded-full ${isCorrect ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/50 dark:text-emerald-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-900/50 dark:text-rose-300'}">
+                            ${isCorrect ? '✓ Correct' : '✕ Wrong'}
+                        </span>
+                    </div>
+                    <p class="font-semibold text-slate-900 dark:text-white mb-3 text-sm sm:text-base">${q.question}</p>
+                    <div class="space-y-1.5 text-sm">
+                        <div class="${isCorrect ? 'text-emerald-700 dark:text-emerald-400' : 'text-rose-600 dark:text-rose-400'}">
+                            <strong>Your answer:</strong> ${userAnsText}
+                        </div>
+                        ${!isCorrect ? `<div class="text-emerald-700 dark:text-emerald-400"><strong>Correct answer:</strong> ${correctAnsText}</div>` : ''}
+                        ${q.explanation ? `<div class="mt-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-700/50 text-slate-700 dark:text-slate-200 text-xs sm:text-sm"><strong>Explanation:</strong> ${q.explanation}</div>` : ''}
+                        ${!q.explanation && q.type === 'tf' && q.correction ? `<div class="mt-2 p-3 rounded-xl bg-slate-50 dark:bg-slate-700/50 text-slate-700 dark:text-slate-200 text-xs sm:text-sm"><strong>Correction:</strong> ${q.correction}</div>` : ''}
+                    </div>
+                `;
+                list.appendChild(card);
+            });
+        }
+    </script>
+</body>
+</html>
